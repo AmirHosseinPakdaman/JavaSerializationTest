@@ -1,0 +1,5 @@
+package serializationtest;
+
+public class Serializer {
+
+}
